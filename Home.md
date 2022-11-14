@@ -4,5 +4,5 @@ Hello world
 
 
 ### Para mas información 
-escríbame aquí
+[Escríbame aquí](Contact)
 
